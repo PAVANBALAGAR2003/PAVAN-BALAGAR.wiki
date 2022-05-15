@@ -4,4 +4,4 @@
 |----|----|----|----|----|----|
 |1.|Pavan.Balagar | Watching Movies , Bike Riding | 7619333727 | EEE |
 |2.|Soham.Tilaj.Sawant | Playing Cricket | 6364693617 | ECE |
-|3.|Kaveri.Basavaraj.Hanabar | Listening Songs, Reading Stories | 7899567889 | CS |
+|3.|Kaveri.Basavaraj.Hanabar | Listening Songs, Reading Stories | 7899567889 | CSE |
